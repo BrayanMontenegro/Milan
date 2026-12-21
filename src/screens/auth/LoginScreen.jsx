@@ -190,23 +190,24 @@ export default function LoginScreen({ navigation }) {
   return (
     <KeyboardAvoidingView
       style={styles.keyboardContainer}
+      className="login-screen"
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
       enabled={Platform.OS === 'ios'}
     >
       <StatusBar style="light" />
 
       {/* Relleno superior azul para la cabecera */}
-      <View style={styles.topBlueFill} pointerEvents="none" />
+      <View style={styles.topBlueFill} className="login-top-fill" pointerEvents="none" />
 
       <ScrollView
         ref={scrollViewRef}
-        style={styles.webScrollView}
+        className="login-scroll"
         contentContainerStyle={styles.scrollContent}
         keyboardShouldPersistTaps="handled"
         showsVerticalScrollIndicator={false}
       >
         {/* Encabezado Azul Superior con Logo Redondo e Identidad Horizontal */}
-        <View style={styles.headerBg}>
+        <View style={styles.headerBg} className="login-header">
           {/* Dispersión armónica de texturas circulares en todo el campo celeste/azul */}
           <View style={styles.circleGlowLeftWide} pointerEvents="none" />
           <View style={styles.circleGlowTopCenter} pointerEvents="none" />
@@ -223,14 +224,14 @@ export default function LoginScreen({ navigation }) {
           </View>
 
           {/* Fila Horizontal: Contenedor Redondo de Logo + Nombre y Subtítulo */}
-          <View style={styles.brandHorizontalRow}>
-            <View style={styles.logoCircle}>
+          <View style={styles.brandHorizontalRow} className="login-brand">
+            <View style={styles.logoCircle} className="login-logo">
               <MilanLogo width={62} height={62} primaryColor="#0047a6" secondaryColor="#0f172a" />
             </View>
 
-            <View style={styles.brandTextContainer}>
-              <Text style={styles.appTitle}>Clínica Milán</Text>
-              <Text style={styles.appSubtitle}>
+            <View style={styles.brandTextContainer} className="login-brand-text">
+              <Text style={styles.appTitle} className="login-app-title">Clínica Milán</Text>
+              <Text style={styles.appSubtitle} className="login-app-subtitle">
                 Gestión Integral de Especialidades Médicas
               </Text>
             </View>
@@ -238,7 +239,7 @@ export default function LoginScreen({ navigation }) {
         </View>
 
         {/* Caída en Cascada Ondulada Circular (Transición SVG) */}
-        <View style={styles.waveWrapper}>
+        <View style={styles.waveWrapper} className="login-wave">
           <Svg
             width="100%"
             height={70}
@@ -265,6 +266,7 @@ export default function LoginScreen({ navigation }) {
             styles.formContainer,
             extraPadding > 0 && { paddingBottom: extraPadding + 30, flexGrow: 0 },
           ]}
+          className="login-form"
         >
           <View style={styles.cardHeader}>
             <Text style={styles.cardTitle}>Bienvenido</Text>
