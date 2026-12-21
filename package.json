@@ -1,34 +1,29 @@
 {
-  "name": "milanproyect",
-  "private": true,
-  "version": "0.0.0",
+  "name": "milanproyectapp",
+  "version": "1.0.0",
   "type": "module",
+  "main": "src/main.jsx",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.116.0",
+    "lucide-react": "^1.94.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-router-dom": "^7.18.8"
+  },
   "scripts": {
     "dev": "vite",
+    "start": "vite",
     "build": "vite build",
-    "lint": "oxlint",
+    "build:web": "vite build",
+    "build:pwa": "vite build",
     "preview": "vite preview",
-    "doctor": "npx react-doctor@latest"
+    "lint": "eslint App.jsx src vite.config.js"
   },
-  "dependencies": {
-    "@popperjs/core": "^2.11.8",
-    "@supabase/supabase-js": "^2.116.0",
-    "bootstrap": "^5.3.8",
-    "bootstrap-icons": "^1.13.1",
-    "exceljs": "^4.4.0",
-    "react": "^19.2.8",
-    "react-bootstrap": "^2.10.10",
-    "react-dom": "^19.2.8",
-    "react-icons": "^5.7.0",
-    "react-router-dom": "^7.18.4",
-    "react-toastify": "^11.1.0"
-  },
+  "private": true,
   "devDependencies": {
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.7",
-    "@vitejs/plugin-react": "^6.1.1",
-    "oxlint": "^1.81.0",
-    "react-doctor": "^0.9.18",
-    "vite": "^8.3.0"
+    "@types/react": "^19.3.4",
+    "eslint": "^9.0.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
   }
 }
